@@ -100,4 +100,8 @@ pip freeze > requirements.txt
 
 ---
 
+<img width="1919" height="870" alt="Screenshot 2026-03-10 161708" src="https://github.com/user-attachments/assets/9c31ab0d-fe8e-42a2-a50b-fdfb4ac99d32" />
+<img width="1892" height="853" alt="image" src="https://github.com/user-attachments/assets/04571c41-50ca-4214-ace4-42fad85661cb" />
+<img width="1903" height="510" alt="image" src="https://github.com/user-attachments/assets/e3853427-f425-448f-9ab5-2649454674fc" />
+
 
